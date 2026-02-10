@@ -26,4 +26,4 @@ Tip: put team-specific code in `user/` to keep updates clean.
 - `docs/setup.md`
 - `docs/explain.md`
 - `docs/checklist.md`
-- Documentation portal: [clasi.app](https://clasi.app)
+- Documentation portal: [docs.clasi.app](https://docs.clasi.app) 
